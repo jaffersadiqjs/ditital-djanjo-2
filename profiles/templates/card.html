@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="card shadow mx-auto" style="max-width: 400px;">
+    
+    <div class="card-body text-center">
+        <h3 class="card-title">{{ name }}</h3>
+        <h5 class="text-muted">{{ title }}</h5>
+        <hr>
+        <p><strong>Email:</strong> {{ email }}</p>
+        <p><strong>Phone:</strong> {{ phone }}</p>
+        <p><a href="{{ website }}" target="_blank">Website</a></p>
+        <p><a href="{{ linkedin }}" target="_blank">LinkedIn</a> | <a href="{{ github }}" target="_blank">GitHub</a></p>
+    </div>
+</div>
+{% endblock %}
